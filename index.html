@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f1e7">
+    <meta name="description" content="A two-week field journal of building Godot Garden, a cozy farming game.">
+    <title>Godot Garden — Field Notes</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Godot Garden home">
+        <span class="brand-mark" aria-hidden="true">g</span>
+        <span><strong>Godot Garden</strong><small>field notes · devlog</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#journey">The journey</a>
+        <a href="#gallery">Snapshots</a>
+        <a class="nav-cta" href="#credits">About this project <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero page-wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> A small game, growing every day</p>
+          <h1 id="hero-title">A little garden,<br><em>built with heart.</em></h1>
+          <p class="hero-intro">Follow the first two weeks of my cozy farming game: from a Python-to-Godot port and a pen full of chickens to a world with a home of its own.</p>
+          <a class="button button-dark" href="#journey">Explore the devlog <span aria-hidden="true">↓</span></a>
+          <div class="hero-signoff"><span class="signoff-rule"></span><span>Made slowly, one tile at a time</span></div>
+        </div>
+        <figure class="hero-art">
+          <img src="assets/week-2/01.png" alt="An early Godot Garden scene with a customizable wooden home and the player character">
+          <figcaption><span class="photo-pin" aria-hidden="true"></span> A new home on the new map <span class="caption-date">NOV 2026</span></figcaption>
+          <span class="hero-stamp" aria-hidden="true"><span>GROW</span><strong>°</strong><span>AS YOU GO</span></span>
+        </figure>
+        <div class="hero-note" aria-hidden="true"><span>✳</span> A work in progress,<br>and proud of it.</div>
+      </section>
+
+      <section class="stats page-wrap" aria-label="Development highlights">
+        <div class="stat"><strong>02</strong><span>weeks of<br>field notes</span></div>
+        <div class="stat"><strong>05</strong><span>little animals<br>on the move</span></div>
+        <div class="stat"><strong>2</strong><span>original tracks<br>in rotation</span></div>
+        <div class="stat stat-highlight"><strong>42.5M+</strong><span>tiny-house<br>combinations</span></div>
+      </section>
+
+      <section class="journey section-pad" id="journey" aria-labelledby="journey-title">
+        <div class="page-wrap">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">The development diary</p>
+              <h2 id="journey-title">Two weeks in the making</h2>
+            </div>
+            <p class="section-aside">A few bugs, a lot of tiles,<br>and a world taking shape.</p>
+          </div>
+
+          <article class="week-card week-one">
+            <div class="week-label">
+              <span class="week-number">01</span>
+              <div><p class="eyebrow">Week one</p><h3>Finding my feet</h3></div>
+              <span class="week-dates">NOV 10 — 15, 2026</span>
+            </div>
+            <div class="timeline">
+              <div class="timeline-entry">
+                <time datetime="2026-11-10">NOV 10</time>
+                <div><h4>From Python to GDScript</h4><p>I started porting the game to Godot, bringing over the sprite animations and learning how to make them change with the player's direction.</p></div>
+              </div>
+              <div class="timeline-entry">
+                <time datetime="2026-11-11">NOV 11</time>
+                <div><h4>A world that sorts itself out</h4><p>Y-sorting and collisions came together. The map was still a debug space, but I was already dreaming bigger.</p></div>
+              </div>
+              <div class="timeline-entry">
+                <time datetime="2026-11-12">NOV 12</time>
+                <div><h4>Five animals join the farm</h4><p>After wrestling with camera movement and wandering entities, I got five animals moving and animating—and added the chicken that started it all.</p></div>
+              </div>
+              <div class="timeline-entry">
+                <time datetime="2026-11-12">NOV 12</time>
+                <div><h4>A little music in the meadow</h4><p>Two tracks now play at random intervals, with fades in and out. The debug map also became a handy place to test collisions (and admire all those chicken nuggets).</p></div>
+              </div>
+              <div class="timeline-entry">
+                <time datetime="2026-11-13">NOV 13</time>
+                <div><h4>The great texture migration</h4><p>Hundreds of texture files were rigged into tilemaps—part of a much bigger pack of more than 5,000 textures.</p></div>
+              </div>
+              <div class="timeline-entry">
+                <time datetime="2026-11-15">NOV 15</time>
+                <div><h4>The first beta ships</h4><p>I built the F-key menu, wired up resume, quit, and music controls, then shipped the first beta. Move with WASD, run with Shift, and open the menu with F.</p></div>
+              </div>
+            </div>
+            <p class="week-footnote"><span aria-hidden="true">✳</span> First week, first beta. The garden is officially growing.</p>
+          </article>
+
+          <article class="week-card week-two">
+            <div class="week-label">
+              <span class="week-number">02</span>
+              <div><p class="eyebrow">Week two</p><h3>Making it feel like home</h3></div>
+              <span class="week-dates">NOV 17 — 22, 2026</span>
+            </div>
+            <div class="timeline">
+              <div class="timeline-entry">
+                <time datetime="2026-11-17">NOV 17</time>
+                <div><h4>A fresh map begins</h4><p>I moved on from the debug map and started building the proper world, tilemap by tilemap.</p></div>
+              </div>
+              <div class="timeline-entry">
+                <time datetime="2026-11-18">NOV 18</time>
+                <div><h4>Between scenes, without the guesswork</h4><p>A menu button now takes you to the other scene with a loading screen. I also began planning a home whose parts could be swapped and recolored.</p></div>
+              </div>
+              <div class="timeline-entry">
+                <time datetime="2026-11-19">NOV 19</time>
+                <div><h4>A sign with something to say</h4><p>The house got a sign and an interactive menu, giving the player a first way to start making it their own.</p></div>
+              </div>
+              <div class="timeline-entry">
+                <time datetime="2026-11-20">NOV 20</time>
+                <div><h4>One tiny house, millions of possibilities</h4><p>The customization screen now swaps house parts and saves the choices between scenes. The combinations add up to more than 42 million.</p></div>
+              </div>
+              <div class="timeline-entry">
+                <time datetime="2026-11-22">NOV 22</time>
+                <div><h4>The world gets its texture</h4><p>Trees, grass, Y-sorting, and surface-specific footsteps made the new map feel more alive. Walking sounds also change with the ground and movement speed.</p></div>
+              </div>
+              <div class="timeline-entry">
+                <time datetime="2026-11-22">NOV 22</time>
+                <div><h4>One more bug, then one more minute</h4><p>The house is mostly there, though its collision still needs polish. Debugging had its ups and downs—but the main world is ready to explore.</p></div>
+              </div>
+            </div>
+            <div class="how-to-play">
+              <span class="how-to-icon" aria-hidden="true">⌖</span>
+              <div><strong>Find the house</strong><p>Press <kbd>F</kbd> and choose the person icon to enter the main world. Follow the path left to the sign by the house, then press <kbd>E</kbd>.</p></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery-section section-pad" id="gallery" aria-labelledby="gallery-title">
+        <div class="page-wrap">
+          <div class="section-heading">
+            <div><p class="eyebrow">Little looks at a growing world</p><h2 id="gallery-title">Snapshots from the farm</h2></div>
+            <p class="section-aside">Sixteen moments from<br>the first two weeks.</p>
+          </div>
+          <div class="gallery-group">
+            <div class="gallery-label"><span>01</span><h3>Week one</h3><span class="gallery-line"></span><small>THE FIRST BETA</small></div>
+            <div class="gallery-grid">
+              <figure class="gallery-item gallery-item-tall"><img src="assets/week-1/01.png" alt="Early farm game development screenshot, week one, image 1" loading="lazy"><figcaption>Early days <span>01</span></figcaption></figure>
+              <figure class="gallery-item"><img src="assets/week-1/02.png" alt="Early farm game development screenshot, week one, image 2" loading="lazy"><figcaption>Finding the frame <span>02</span></figcaption></figure>
+              <figure class="gallery-item"><img src="assets/week-1/03.png" alt="Early farm game development screenshot, week one, image 3" loading="lazy"><figcaption>Tile by tile <span>03</span></figcaption></figure>
+              <figure class="gallery-item gallery-item-wide"><img src="assets/week-1/04.png" alt="Early farm game development screenshot, week one, image 4" loading="lazy"><figcaption>A world takes shape <span>04</span></figcaption></figure>
+              <figure class="gallery-item"><img src="assets/week-1/05.png" alt="Early farm game development screenshot, week one, image 5" loading="lazy"><figcaption>Little details <span>05</span></figcaption></figure>
+              <figure class="gallery-item"><img src="assets/week-1/06.png" alt="Early farm game development screenshot, week one, image 6" loading="lazy"><figcaption>Farm life <span>06</span></figcaption></figure>
+              <figure class="gallery-item"><img src="assets/week-1/07.png" alt="Early farm game development screenshot, week one, image 7" loading="lazy"><figcaption>Getting around <span>07</span></figcaption></figure>
+              <figure class="gallery-item gallery-item-wide"><img src="assets/week-1/08.webp" alt="Early farm game development screenshot, week one, image 8" loading="lazy"><figcaption>On the move <span>08</span></figcaption></figure>
+              <figure class="gallery-item"><img src="assets/week-1/09.webp" alt="Early farm game development screenshot, week one, image 9" loading="lazy"><figcaption>First experiments <span>09</span></figcaption></figure>
+              <figure class="gallery-item"><img src="assets/week-1/10.png" alt="Early farm game development screenshot, week one, image 10" loading="lazy"><figcaption>The first beta <span>10</span></figcaption></figure>
+            </div>
+          </div>
+          <div class="gallery-group gallery-group-two">
+            <div class="gallery-label"><span>02</span><h3>Week two</h3><span class="gallery-line"></span><small>A PLACE TO CALL HOME</small></div>
+            <div class="gallery-grid gallery-grid-week-two">
+              <figure class="gallery-item gallery-item-wide"><img src="assets/week-2/01.png" alt="The customizable tiny house in the new main-world map" loading="lazy"><figcaption>A new home on the map <span>01</span></figcaption></figure>
+              <figure class="gallery-item"><img src="assets/week-2/02.webp" alt="Farm game development screenshot, week two, image 2" loading="lazy"><figcaption>Making it yours <span>02</span></figcaption></figure>
+              <figure class="gallery-item"><img src="assets/week-2/03.png" alt="Farm game development screenshot, week two, image 3" loading="lazy"><figcaption>New paths <span>03</span></figcaption></figure>
+              <figure class="gallery-item"><img src="assets/week-2/04.png" alt="Farm game development screenshot, week two, image 4" loading="lazy"><figcaption>On the farm <span>04</span></figcaption></figure>
+              <figure class="gallery-item gallery-item-wide"><img src="assets/week-2/05.png" alt="Farm game development screenshot, week two, image 5" loading="lazy"><figcaption>Home improvements <span>05</span></figcaption></figure>
+              <figure class="gallery-item"><img src="assets/week-2/06.png" alt="Farm game development screenshot, week two, image 6" loading="lazy"><figcaption>Latest field notes <span>06</span></figcaption></figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing page-wrap" aria-label="A note on the project">
+        <span class="closing-flower" aria-hidden="true">✳</span>
+        <p>Still growing. <em>Always learning.</em></p>
+        <span class="closing-flower" aria-hidden="true">✳</span>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="credits">
+      <div class="page-wrap footer-inner">
+        <div><a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">g</span><span><strong>Godot Garden</strong><small>field notes · devlog</small></span></a><p class="footer-note">A personal game-development project in progress.</p></div>
+        <div class="asset-credit"><span class="eyebrow">Asset pack credit</span><p>Some in-game art uses assets by <strong>EmanuelleDev</strong>.</p><a href="https://emanuelledev.itch.io/" target="_blank" rel="noopener noreferrer">Visit EmanuelleDev on itch.io <span aria-hidden="true">↗</span></a></div>
+        <p class="copyright">© 2026 · Made with care<br>Game screenshots are development progress images.</p>
+      </div>
+    </footer>
+  </body>
+</html>
